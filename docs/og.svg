@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="96" y="96" width="104" height="104" rx="4" fill="none" stroke="#39ff14" stroke-width="4"/>
+  <g transform="translate(100 100) scale(1.5)">
+    <rect x="8" y="14" width="48" height="36" rx="4" fill="none" stroke="#39ff14" stroke-width="2.5"/>
+    <circle cx="22" cy="28" r="5.5" fill="none" stroke="#39ff14" stroke-width="2.5"/>
+    <circle cx="42" cy="28" r="5.5" fill="none" stroke="#39ff14" stroke-width="2.5"/>
+    <path d="M19 46l5-8h16l5 8" fill="none" stroke="#39ff14" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <text x="238" y="172" font-family="DejaVu Sans Mono, ui-monospace, monospace" font-size="72" font-weight="700" fill="#d6d6d6">gross.systems</text>
+  <text x="96" y="540" font-family="DejaVu Sans Mono, ui-monospace, monospace" font-size="28" fill="#8a8a8a">Andrew Gross</text>
+</svg>

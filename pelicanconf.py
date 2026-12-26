@@ -18,6 +18,9 @@ AUTHOR_FEED_RSS = None
 STATIC_PATHS = ['images', 'extra']
 EXTRA_PATH_METADATA = {
     'extra/CNAME': {'path': 'CNAME'},
+    'extra/favicon.svg': {'path': 'favicon.svg'},
+    'extra/og.svg': {'path': 'og.svg'},
+    'extra/og.png': {'path': 'og.png'},
 }
 
 DISPLAY_PAGES_ON_MENU = False
