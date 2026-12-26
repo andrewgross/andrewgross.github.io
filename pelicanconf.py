@@ -2,6 +2,11 @@ AUTHOR = 'Andrew Gross'
 SITENAME = 'gross.systems'
 # SITEURL = "https://gross.systems"
 
+import pathlib
+
+PLUGIN_PATHS = [str(pathlib.Path(__file__).resolve().parent / 'plugins')]
+PLUGINS = ['git_history']
+
 PATH = "content"
 
 TIMEZONE = 'America/New_York'
