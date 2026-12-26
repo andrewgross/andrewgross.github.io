@@ -7,7 +7,18 @@
   <meta name="generator" content="Pelican" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" type="text/css" href="theme/css/main.css" />
+  <link
+    href="https://gross.systems/feeds/all.atom.xml"
+    type="application/atom+xml" rel="alternate" title="gross.systems Full Atom Feed" />
 
+  <meta property="og:site_name" content="gross.systems">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Exploding JSON and Lists in Pyspark">
+<meta property="og:description" content="JSON can kind of suck in PySpark sometimes. It is often that I end up with a dataframe where the response from an API call or other request is stuffed into a column as a JSON string. It will have a c…">  <meta property="og:url" content="https://gross.systems/exploding-json-and-lists-in-pyspark.html">
+  <link rel="canonical" href="https://gross.systems/exploding-json-and-lists-in-pyspark.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Exploding JSON and Lists in Pyspark">
+<meta name="twitter:description" content="JSON can kind of suck in PySpark sometimes. It is often that I end up with a dataframe where the response from an API call or other request is stuffed into a column as a JSON string. It will have a c…">
 
 
 
@@ -15,17 +26,11 @@
 </head>
 
 <body>
-  <!-- <header>
-    <nav>
-      <ul>
-      </ul>
-    </nav>
-  </header> -->
   <main>
 <article>
   <header>
     <h1>
-      <a href="/exploding-json-and-lists-in-pyspark.html" rel="bookmark" title="Permalink to Exploding JSON and Lists in Pyspark">Exploding JSON and Lists in Pyspark</a>
+      <a href="https://gross.systems/exploding-json-and-lists-in-pyspark.html" rel="bookmark" title="Permalink to Exploding JSON and Lists in Pyspark">Exploding JSON and Lists in Pyspark</a>
     </h1>
     
   </header>
@@ -248,11 +253,18 @@ df = df.withColumn(column, F.from_json(F.col(json_string_column), schema=schema)
       </time></p>
   </footer>
   <!--         <p>
-          Category: <a href="/category/misc.html">misc</a>
+          Category: <a href="https://gross.systems/category/misc.html">misc</a>
         </p>
   </footer> -->
 </article>
   </main>
+  <footer class="site-footer">
+    <a href="https://bsky.app/profile/gross.systems">Andrew Gross</a>
+    &middot;
+    <a href="https://gross.systems/archives.html">Archive</a>
+    &middot;
+    <a href="https://gross.systems/feeds/all.atom.xml">Atom</a>
+  </footer>
 </body>
 
 </html>

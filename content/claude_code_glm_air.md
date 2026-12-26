@@ -1,5 +1,6 @@
 Title: Running Claude Code with GLM Air
 Date: 2025-09-08 9:51
+Status: hidden
 
 Claude Code is fun and all, but I am curious how much is the model and how much is the prompting. It's also really expensive or locks you out. To this end, I wanted to try running Claude Code backed by a local model, named [GLM-Air-FP8](https://huggingface.co/zai-org/GLM-4.5-Air-FP8).  This took a bit of doing as a lot of the pieces aren't quite there yet.
 
